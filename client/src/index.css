@@ -10,6 +10,9 @@
     blue    -> steel teal  (gradient partner)
 */
 @theme {
+  /* Extra step below sm (40rem). Keep it in rem so Tailwind orders it correctly. */
+  --breakpoint-xs: 30rem;
+
   --font-display: 'Inter Tight Variable', 'Inter Tight', system-ui, sans-serif;
   --font-body: 'Inter Variable', 'Inter', system-ui, sans-serif;
   --font-accent: 'Instrument Serif', Georgia, serif;
