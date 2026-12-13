@@ -8,7 +8,8 @@ import {
   Boxes, 
   CheckCircle2, 
   ArrowUpRight,
-  Eye
+  Eye,
+  Route
 } from 'lucide-react';
 import { GithubIcon } from './SocialIcons';
 
@@ -70,6 +71,26 @@ export const Projects: React.FC = () => {
       badge: 'User Favorite',
       previewGradient: 'from-amber-100/50 via-white/80 to-orange-100/50',
       icon: ShieldCheck,
+    },
+    {
+      id: 'tollwise',
+      name: 'Tollwise',
+      tagline: 'Cheapest Road Routes with Free Toll Passes',
+      skills: ['React', 'TypeScript', 'MapLibre GL', 'Motion', 'Vite', 'OSRM', 'Nominatim'],
+      github: 'https://github.com/manishkumarnarayan/cheapest-route',
+      liveLink: 'https://cheapest-route-iota.vercel.app/',
+      description:
+        'A hackathon route planner for India that works out the cheapest road trip when you hold a limited number of free toll passes. It picks the roads and decides where to spend each pass in a single search. Toll prices are made-up demo data.',
+      keyFeatures: [
+        'Dijkstra over (city, passes used) states, not a greedy toll waiver',
+        'Live roads from OpenStreetMap via OSRM, with Nominatim place search',
+        'Sample map of 153 cities and 258 roads across India',
+        'Solver checked against brute force on 2,000 random networks',
+      ],
+      accentColor: 'from-teal-400 to-emerald-500',
+      badge: 'Hackathon Build',
+      previewGradient: 'from-teal-100/60 via-white/80 to-emerald-100/60',
+      icon: Route,
     },
     {
       id: 'portfolio-3d',
